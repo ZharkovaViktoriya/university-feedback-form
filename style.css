@@ -1,12 +1,12 @@
 :root {
   color-scheme: light;
-  --background: #eef3f8;
-  --surface: #ffffff;
-  --text: #182230;
-  --muted: #617083;
-  --primary: #155eef;
-  --primary-hover: #004eeb;
-  --border: #d7e0ea;
+  --background: #f5f2ed;    
+  --surface: #ffffff;         
+  --text: #1c1917;            
+  --muted: #6b635b;            
+  --primary: #ea580c;          
+  --primary-hover: #c2410c;    
+  --border: #e2dcd3; 
   --success-bg: #eaf8ef;
   --success-text: #176b3a;
   --error-bg: #fff0f0;
@@ -48,7 +48,7 @@ body {
 .contact-card__intro {
   padding: 56px 46px;
   color: #ffffff;
-  background: linear-gradient(145deg, #0b4ecc, #173d8f);
+  background: linear-gradient(155deg, #292524 0%, #1c1917 65%, #3b1d0e 100%);
 }
 
 .eyebrow {
@@ -57,7 +57,7 @@ body {
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: #bcd4ff;
+  color: #fb923c;
 }
 
 h1 {
@@ -91,7 +91,7 @@ h1 {
   content: "✓";
   position: absolute;
   left: 0;
-  color: #8fb7ff;
+  color: #fb923c;
   font-weight: 800;
 }
 
@@ -118,7 +118,7 @@ label {
 }
 
 label span[aria-hidden="true"] {
-  color: #d92d20;
+  color: #ea580c;
 }
 
 input,
@@ -129,7 +129,7 @@ select {
   border-radius: 12px;
   padding: 13px 14px;
   color: var(--text);
-  background: #fbfcfe;
+  background: #faf8f5;
   font: inherit;
   outline: none;
   transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
