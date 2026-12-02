@@ -2,7 +2,14 @@ const limits = {
   name: 60,
   email: 120,
   phone: 25,
+  topic: 50,
   message: 1500
+};
+
+const topics = {
+  study: "Учебный вопрос",
+  tech: "Техническая проблема",
+  other: "Другое"
 };
 
 function json(data, status = 200) {
@@ -63,6 +70,7 @@ export default {
     const name = normalize(body.name, limits.name);
     const email = normalize(body.email, limits.email).toLowerCase();
     const phone = normalize(body.phone, limits.phone);
+    const topic = normalize(body.topic, limits.topic);
     const message = normalize(body.message, limits.message);
     const consent = body.consent === true;
 
@@ -74,6 +82,9 @@ export default {
     }
     if (!isPhone(phone)) {
       return json({ error: "Проверьте формат телефона." }, 400);
+    }
+    if (!isTopic(topic)) {
+      return json({ error: "Выбрана некорректная тема обращения." }, 400);
     }
     if (message.length < 10) {
       return json({ error: "Сообщение должно содержать минимум 10 символов." }, 400);
@@ -101,6 +112,7 @@ export default {
       `Имя: ${name}`,
       `Email: ${email}`,
       `Телефон: ${phone || "не указан"}`,
+      `Тема: ${topics[topic] || "не указана"}`,
       "",
       "Сообщение:",
       message,
