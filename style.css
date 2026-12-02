@@ -48,7 +48,7 @@ body {
 .contact-card__intro {
   padding: 56px 46px;
   color: #ffffff;
-  background: linear-gradient(155deg, #292524 0%, #1c1917 65%, #3b1d0e 100%);
+  background: linear-gradient(155deg, #fef9c3 0%, #ffedd5 55%, #fed7aa 100%);
 }
 
 .eyebrow {
@@ -57,18 +57,24 @@ body {
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: #fb923c;
+  color: #c2410c;
 }
 
 h1 {
   margin: 0 0 18px;
   font-size: clamp(2rem, 5vw, 3.15rem);
   line-height: 1.02;
+  color: #1c1917;
+}
+
+.contact-card__intro h2,
+.contact-card__intro h3 {
+  color: #1c1917;
 }
 
 .contact-card__intro > p:not(.eyebrow) {
   margin: 0;
-  color: #dbe7ff;
+  color: #44403c;
   line-height: 1.7;
 }
 
