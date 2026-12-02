@@ -3,7 +3,8 @@
   --background: #fcfaf2;       
   --surface: #ffffff;        
   --yellow-panel: #fce844;   
-  --ink: #141414;          
+  --ink: #141414;  
+  --text: #141414;
   --muted: #525252;       
   --primary: #ea580c;          
   --primary-hover: #c2410c;    
@@ -23,7 +24,7 @@ body {
   margin: 0;
   min-width: 320px;
   background:
-    radial-gradient(circle at top left, rgba(21, 94, 239, 0.14), transparent 34rem),
+    radial-gradient(circle at top left, rgba(252, 232, 68, 0.25), transparent 34rem),
     var(--background);
   color: var(--text);
 }
@@ -91,7 +92,8 @@ h1 {
 .advantages li {
   position: relative;
   padding-left: 28px;
-  color: #eef4ff;
+  color: var(--ink);
+  font-weight: 500; 
   line-height: 1.5;
 }
 
@@ -137,7 +139,7 @@ select {
   border-radius: 12px;
   padding: 13px 14px;
   color: var(--text);
-  background: #faf8f5;
+   background-color: #faf8f5;
   font: inherit;
   outline: none;
   transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
@@ -150,7 +152,7 @@ select {
   background-repeat: no-repeat;
   background-position: right 14px center;
   background-size: 16px;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://w3.org' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23617083' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://w3.org' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23141414' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
 }
 
 textarea {
@@ -161,7 +163,7 @@ textarea {
 input:focus,
 textarea:focus,
 select:focus {
-  background: #ffffff;
+  background-color: #ffffff;
   border-color: var(--ink);
   box-shadow: 0 0 0 4px rgba(252, 232, 68, 0.55);
 }
