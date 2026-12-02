@@ -37,6 +37,10 @@ function isPhone(value) {
   return value === "" || /^[0-9+() -]{7,25}$/.test(value);
 }
 
+function isTopic(value) {
+  return value === "" || Object.hasOwn(topics, value);
+}
+
 export default {
   async fetch(request) {
     if (request.method !== "POST") {
