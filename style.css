@@ -140,7 +140,7 @@ select {
   border-radius: 12px;
   padding: 13px 14px;
   color: var(--text);
-  background-color:  #e0e2d9;
+  background-color: #f5f4f7;
   font: inherit;
   outline: none;
   transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
