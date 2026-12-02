@@ -122,7 +122,8 @@ label span[aria-hidden="true"] {
 }
 
 input,
-textarea {
+textarea,
+select {
   width: 100%;
   border: 1px solid var(--border);
   border-radius: 12px;
@@ -134,20 +135,31 @@ textarea {
   transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
 }
 
+select {
+  appearance: none;
+  cursor: pointer;
+  padding-right: 40px;
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  background-size: 16px;
+}
+
 textarea {
   resize: vertical;
   min-height: 132px;
 }
 
 input:focus,
-textarea:focus {
+textarea:focus,
+select:focus {
   border-color: var(--primary);
   background: #ffffff;
   box-shadow: 0 0 0 4px rgba(21, 94, 239, 0.12);
 }
 
 input:user-invalid,
-textarea:user-invalid {
+textarea:user-invalid,
+select:user-invalid {
   border-color: #d92d20;
 }
 
